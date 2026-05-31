@@ -1,0 +1,58 @@
+.Calculator {
+    background-color: black;
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border: 5px solid yellowgreen;
+    border-radius: 20px;
+}
+
+#numbers {
+    font-size: 20px;
+    background-color: black;
+    color: orange;
+    height: 60px;
+    width: 200px;
+    border: 1px light black;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+.clear {
+    background-color: rgb(238, 137, 100);
+    color: red;
+    height: 50px;
+    width: 50px;
+    border: 1px solid red;
+    border-radius: 10px;
+}
+
+button {
+    background-color: black;
+    color: whitesmoke;
+    height: 50px;
+    width: 50px;
+    margin: 10px 10px 10px;
+    border: 3px light black;
+    border-radius: 10px;
+}
+
+.operator {
+    height: 50px;
+    width: 50px;
+    background-color: rgb(224, 146, 11);
+    color: whitesmoke;
+    border: 1px light rgb(233, 199, 155);
+    border-radius: 5px;
+}
+
+.equalTo {
+    background-color: orange;
+    color: black;
+    height: 50px;
+    width: 50px;
+    border: 1px solid orange;
+    border-radius: 5px;
+} 
